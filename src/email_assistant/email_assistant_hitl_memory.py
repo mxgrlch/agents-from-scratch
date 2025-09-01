@@ -40,7 +40,7 @@ def get_memory(store, namespace, default_content=None):
     """
     # Search for existing memory with namespace and key
     user_preferences = store.get(namespace, "user_preferences")
-    
+    # testing git stuff
     # If memory exists, return its content (the value)
     if user_preferences:
         return user_preferences.value
